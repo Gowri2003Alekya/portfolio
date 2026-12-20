@@ -1,4 +1,4 @@
-# Peddimsetti Gowri Alekya — Portfolio with Google Gmail SMTP (FastAPI, Port 5000)
+# Peddimsetti Gowri Alekya — Portfolio
 
 <div align="center">
 
