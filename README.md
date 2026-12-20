@@ -1,5 +1,7 @@
 # Peddimsetti Gowri Alekya — Portfolio with Google Gmail SMTP (FastAPI, Port 5000)
 
+https://github.com/user-attachments/assets/2f263db0-6c5f-4ade-b170-14f53dfa0160
+
 ## 1. Create a Google App Password (one-time)
 1. Open https://myaccount.google.com/security
 2. Ensure **2-Step Verification** is enabled.
