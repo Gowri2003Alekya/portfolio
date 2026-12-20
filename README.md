@@ -1,7 +1,5 @@
 # Peddimsetti Gowri Alekya — Portfolio with Google Gmail SMTP (FastAPI, Port 5000)
 
-## Preview
-
 <img width="1600" height="771" alt="profile" src="https://github.com/user-attachments/assets/3f099ac3-20e5-4ad7-adca-2ccfe95ca878" />
 
 https://github.com/user-attachments/assets/2f263db0-6c5f-4ade-b170-14f53dfa0160
