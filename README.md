@@ -9,9 +9,9 @@
 Copy `.env.example` to `.env` and paste your 16-character App Password:
 ```env
 PORT=5000
-GMAIL_USER=gowrialekyapeddimsetti@gmail.com
+GMAIL_USER=Enter gmail of user
 GMAIL_APP_PASSWORD=abcd efgh ijkl mnop
-RECIPIENT_EMAIL=gowrialekyapeddimsetti@gmail.com
+RECIPIENT_EMAIL=Enter RECIPIENT EMAIL
 ```
 *(Change `PORT` in `.env` anytime to use a different port.)*
 
