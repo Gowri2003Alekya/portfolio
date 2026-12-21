@@ -1,4 +1,4 @@
-# ❄️Peddimsetti Gowri Alekya - Portfolio
+# 💫Peddimsetti Gowri Alekya - Portfolio
 
 <div align="center">
 
